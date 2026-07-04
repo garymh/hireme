@@ -30,7 +30,7 @@
     </header>
 
     <section>
-      <p>i would like a job</p>
+      <p>i'm interested in coding with you!</p>
       <p>i'm pretty good at making websites faster and CLIs better</p>
       <p>as you can tell i also dabble in frontend and design</p>
       <p>check this out:</p>
@@ -214,74 +214,102 @@
         <div class="resume-content">
           <h3>summary</h3>
           <p>
-            Senior-level backend engineer who owns products, not just features.
-            20 years in Ruby, 6+ years at GitLab building mission-critical
-            Rails, Go, and AI services. Built and scaled a developer CLI to 128k
-            monthly active users. Maintainer of three production codebases.
+            Senior software engineer who owns products end to end. 15+ years in
+            Ruby, 6+ years at GitLab building highly scalable, event-driven
+            distributed systems (Rails, Go, and AI services) on a multi-tenant
+            SaaS platform. As Engineering DRI for the official GitLab CLI, grew
+            it from 2,500 to 128,000 monthly active users (~60% paying). Built
+            on ClickHouse, PostgreSQL, Redis, and S3; used Prometheus, Grafana,
+            Thanos, OpenTelemetry, Elasticsearch, and Sentry to run and debug
+            production systems. Backend maintainer on three production
+            codebases, on-call incident responder, and a technical interviewer.
           </p>
 
           <h3>experience</h3>
-          <h4 class="job">Backend Engineer → Senior Backend Engineer</h4>
+          <h4 class="job">
+            Backend Engineer → Senior Backend Engineer · Create: Code Review
+          </h4>
           <p>GitLab · Remote · Jan 2020 – Jun 2026</p>
-          <h4>Engineering DRI — Official GitLab CLI (glab)</h4>
+          <h4>
+            GitLab CLI (
+            <pre>glab</pre>
+            ) — Engineering DRI
+          </h4>
           <ul>
             <li>
-              Designed and built a stacked diffs workflow from scratch: full
-              lifecycle management of dependent pull request chains, from
-              proof-of-concept to shipped product.
+              Grew the CLI from 2,500 to 128,000 monthly active users (~60%
+              paying), orchestrating 30+ releases.
             </li>
             <li>
-              Sole maintainer of the security fork: partnered with AppSec to
-              resolve directory traversal, PII leaks, user enumeration, and
-              access control bypasses across multiple release versions.
-            </li>
-            <li>Orchestrated 30+ releases, grew MAU from 2,500 to 128,000.</li>
-            <li>
-              Automated the Homebrew release pipeline, reducing a multi-step
-              manual process to a single action.
+              Designed and shipped a stacked-diffs workflow from
+              proof-of-concept to GA: full lifecycle management of dependent MR
+              chains; demos drove customer validation.
             </li>
             <li>
-              Built a privacy-respecting telemetry system end-to-end, enabling
-              data-driven product decisions: Rails events, Redis counters, Go
-              instrumentation, user opt-out.
+              Brought
+              <pre>glab duo ask</pre>
+              (AI git assistant) to general availability in GitLab v17.2 with
+              self-managed support, packaged as a sellable Duo Enterprise
+              add-on.
+            </li>
+            <li>
+              On call for the CLI and sole maintainer of the security fork:
+              partnered with AppSec to remediate command-execution,
+              environment-variable-leak, and access-control vulnerabilities
+              across releases.
+            </li>
+            <li>
+              Built the code reviewer pool from the ground up to 22 reviewers
+              and 8 maintainers; built a privacy-respecting telemetry system
+              end-to-end (Rails events, Redis counters, Go instrumentation,
+              opt-out).
             </li>
             <li>
               Reviewed 70+ community contributions and mentored 30+ open-source
               contributors on architecture, testing, and code quality.
             </li>
-            <li>
-              Built a team of 20 reviewers and 8 maintainers to scale the
-              project.
-            </li>
           </ul>
-          <h4>Rails Monolith</h4>
+          <h4>Rails Monolith — Code Review</h4>
           <ul>
             <li>
-              Shipped AI-powered code review features end-to-end across a Rails
-              app, Go CLI, and AI gateway, managing production rollout.
+              Resolved a high-profile data-integrity bug for a large enterprise
+              customer (12,000 licenses) where merge requests were created in
+              the wrong namespace, restoring customer trust.
             </li>
             <li>
-              Migrated a major code review feature from a paid tier to the
-              open-source core, decoupling tightly bound code across a 4
-              million+ line monolith.
+              DRI on a 7-figure-ARR customer escalation: wrote SQL to diagnose
+              inefficient queries against a massive production table, surfacing
+              one with 1 billion rows, and drove the storage and query fix with
+              Support.
             </li>
             <li>
-              Developed the backend for a next-generation diff rendering system.
+              Carried on-call and helped resolve "severity 1" incidents: shipped
+              backports with senior/staff engineers, partnered with SREs to
+              gauge impact, served as code-review DRI during AMER hours, and
+              proposed corrective action.
             </li>
             <li>
-              Redesigned a portion of the core diff comparison algorithm and
-              shipped it as the platform default, eliminating misleading
-              artifacts for millions of users.
+              Used benchmarking and profiling tools to diagnose and fix merge
+              request and page-load performance regressions before they reached
+              customers.
             </li>
             <li>
-              Reviewed 530+ merge requests across multiple codebases; promoted
-              to maintainer for 3 projects (Rails monolith, Go CLI, GitLab
-              developer toolkit).
+              Redesigned part of the core diff-comparison algorithm and shipped
+              it as the platform default, eliminating misleading artifacts for
+              millions of users.
             </li>
             <li>
-              Resolved a high-profile data integrity bug for a 12,000-license
-              enterprise customer, restoring trust and strengthening the
-              relationship.
+              Shipped AI-powered code review features end-to-end across Rails,
+              Go CLI, and AI gateway; migrated a major feature from paid tier to
+              open-source core across a 4M+ line monolith.
+            </li>
+            <li>
+              Reviewed 530+ merge requests (backend maintainer 300+, CLI 120+,
+              GDK 60+); promoted to maintainer on three projects.
+            </li>
+            <li>
+              Technical backend interviewer: shadowed and led interviews,
+              contributing to a stage OKR to grow the interviewer pool.
             </li>
           </ul>
           <h4 class="job">Software Developer → Senior Software Developer</h4>
@@ -289,7 +317,8 @@
           <ul>
             <li>
               Lead developer for a Rails application managing PII for 500+
-              faculty members and physicians.
+              faculty members and physicians; provisioned and maintained the
+              cloud infrastructure it ran on.
             </li>
             <li>
               Converted a 50,000-line legacy ColdFusion/Oracle application to
@@ -297,59 +326,66 @@
             </li>
             <li>
               Sole maintainer of LatticeGrid, a Rails app for scholarly
-              publications and inter-programmatic relationship analysis.
+              publications and inter-programmatic relationship analysis;
+              modernized team infrastructure with Ansible/Vagrant and Docker.
             </li>
-            <li>
-              Modernized team infrastructure: Ansible/Vagrant configuration for
-              a grant management system; Docker configurations to streamline
-              developer onboarding.
-            </li>
-            <li>Mentored developers on Git and Ruby fundamentals.</li>
           </ul>
           <h4 class="job">IT Consultant → Senior IT Consultant</h4>
           <p>IBM · Fairfax, VA · Jul 2006 – Feb 2012</p>
           <ul>
             <li>
               Led development for US Air Force and Army clients (Rails, Visual
-              Basic).
-            </li>
-            <li>
-              Additional clients: Spirit AeroSystems, US Army — Army Career
-              Tracker (ACT).
+              Basic); additional clients included Spirit AeroSystems and the US
+              Army Career Tracker (ACT).
             </li>
           </ul>
 
           <h3>skills</h3>
           <h4>Languages:</h4>
           <p>
-            Ruby (20+ yrs), Go (4+ yrs), TypeScript (4+ yrs), SQL/PostgreSQL,
-            JavaScript (Vue.js, React), Shell/Bash
+            Ruby (15+ yrs), Go (4+ yrs), Node.js/TypeScript (4+ yrs),
+            SQL/PostgreSQL, JavaScript (Vue.js, React), Shell/Bash, learning
+            Rust
           </p>
           <h4>Frameworks:</h4>
           <p>Ruby on Rails, RSpec, GraphQL, REST API design, Sidekiq</p>
+          <h4>Data &amp; Storage:</h4>
+          <p>
+            ClickHouse, PostgreSQL (schema design, query tuning, partitioning),
+            Redis, S3, large-table query optimization
+          </p>
+          <h4>Observability:</h4>
+          <p>
+            Prometheus, Grafana, Thanos, OpenTelemetry, Elasticsearch, Sentry,
+            log aggregation, benchmarking &amp; profiling
+          </p>
           <h4>Infrastructure:</h4>
           <p>
-            Git internals (diff algorithms, ref management, RPC integration),
-            CI/CD (goreleaser, Homebrew automation, security releases), Redis,
-            Docker, Ansible/Vagrant
+            Git internals (diff algorithms, ref management, RPC), CI/CD
+            (goreleaser, Homebrew automation, security releases), cloud
+            infrastructure provisioning, Docker, Ansible/Vagrant
+          </p>
+          <h4>Reliability:</h4>
+          <p>
+            On-call incident response, severity-1 incident management,
+            multi-tenant SaaS operations, AppSec collaboration
           </p>
           <h4>Architecture:</h4>
           <p>
-            DB optimization (N+1 elimination, preloading, bulk inserts, async
-            indexing, partitioning), Large-scale migrations, API design (REST,
-            GraphQL, backward compatibility)
+            Event-driven distributed systems, DB optimization (N+1 elimination,
+            preloading, bulk inserts, partitioning), Large-scale migrations, API
+            design (REST, GraphQL, backward compatibility, gRPC)
           </p>
           <h4>AI/ML:</h4>
           <p>
-            AI-powered code review (summaries, automated review, AI-assisted
-            CLI), Cross-service delivery (Rails, CLI, AI Gateway), GitLab Duo,
-            Claude, OpenCode
+            LLM application development, AI-assisted code review &amp; CLI
+            tooling, AI gateway integration, GitLab Duo, Claude
           </p>
 
           <h3>education</h3>
           <p>
-            B.S. in Information Science and Technology<br />The Pennsylvania
-            State University<br />University Park, PA · 2002 – 2006
+            The Pennsylvania State University<br />University Park, PA<br />B.S.
+            in Information Science and Technology · 2002 – 2006
           </p>
         </div>
       </div>
